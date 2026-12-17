@@ -17,6 +17,38 @@
       "archive": "widgets/pt-BR/19aff8ef-18d7-46fe-894d-c56180f241dd/2/2x2/r1.zip",
       "archiveSha256": "1685913a2aacf9a482b9cc48699764038d79d1f42bfabac29f4e3eec05dba9ce",
       "archiveBytes": 123731
+    },
+    {
+      "productId": "19aff8ef-18d7-46fe-894d-c56180f241dd",
+      "version": 2,
+      "size": "2x2",
+      "originalUrl": "https://f6.market.xiaomi.com/download/ThemeMarket/08d83f3b0aa2749b78a473b14936e7752cc1409d7",
+      "originalSha256": "e2aa624203619fdf3bbb8d15a0651b5135ddaf946f09ab11b78a02f0410d9fd1",
+      "locale": "en-US",
+      "title": "Space countdown",
+      "description": "Customizable countdown.",
+      "archiveBytes": 123695,
+      "archiveSha256": "e5c40cefaf2f652c5337063120166a1ace13264a1632a69fd8cbe3bf5ae66167",
+      "status": "review",
+      "revision": 1,
+      "archive": "widgets/en-US/19aff8ef-18d7-46fe-894d-c56180f241dd/2/2x2/r1.zip",
+      "notes": "Manually reviewed text; physical rendering not yet validated. Not selected automatically."
+    },
+    {
+      "productId": "19aff8ef-18d7-46fe-894d-c56180f241dd",
+      "version": 2,
+      "size": "2x2",
+      "originalUrl": "https://f6.market.xiaomi.com/download/ThemeMarket/08d83f3b0aa2749b78a473b14936e7752cc1409d7",
+      "originalSha256": "e2aa624203619fdf3bbb8d15a0651b5135ddaf946f09ab11b78a02f0410d9fd1",
+      "locale": "es-ES",
+      "title": "Cuenta atrás espacial",
+      "description": "Cuenta atrás personalizable.",
+      "archiveBytes": 123761,
+      "archiveSha256": "9f3664d49e433295709f25502e04e544a97ab619a26bbf4f5b572d408fd405cc",
+      "status": "review",
+      "revision": 1,
+      "archive": "widgets/es-ES/19aff8ef-18d7-46fe-894d-c56180f241dd/2/2x2/r1.zip",
+      "notes": "Manually reviewed text; physical rendering not yet validated. Not selected automatically."
     }
   ]
 }
