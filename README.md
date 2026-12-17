@@ -1,17 +1,22 @@
 # Widget Vault Localization
-Community localization patches for the Widget Vault Android app.
-Original widgets and artwork are downloaded from Xiaomi, never stored here.
-The independent app/research repository remains private.
+Brazilian Portuguese translations of widgets for Widget Vault.
+The independent application/research repository remains private.
 
-index.json lists physically validated translations keyed by productId,
-MAML version, size and locale, with revision, original URL/SHA-256 and patch
-path/SHA-256. Each patch contains byte-range UTF-8 edits to specific XML
-entries; original and modified entry hashes are required. No arbitrary code,
-ZIP assets or Xiaomi application binaries are published. Only validated,
-explicitly free original variants are eligible.
+## Distribution
+index.json (schema 2) lists validated translations by product ID, original
+MAML version, dimensions, locale and translation revision.
 
-Clients must verify the original archive, exact catalog identity and patch
-hash before applying edits, and validate the resulting archive. If no matching
-translation is available, use the official original. A changed original hash
-requires a new reviewed patch. Revisions are immutable; the index selects
-the current approved revision. Do not replace old revision files.
+widgets/pt-BR/<productId>/<version>/<size>/r<revision>.zip contains the
+complete localized MTZ-compatible ZIP, including the original artwork.
+patches/ contains optional text-only reproducibility patches.
+
+Clients match the exact official catalog ID, size, version and download URL,
+require explicit free-price metadata, download the listed ZIP, verify its
+byte count and SHA-256, and validate the archive before importing it.
+When a compatible translation is unavailable, use the official original.
+Revisions are immutable; the index selects the approved revision.
+
+The widgets and artwork remain the property of their respective authors.
+This is an independent localization project, not affiliated with Xiaomi.
+Free availability in the Xiaomi catalog does not establish redistribution
+rights. Third-party licenses must be reviewed before wider distribution.

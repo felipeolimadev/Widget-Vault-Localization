@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "entries": [
     {
       "productId": "19aff8ef-18d7-46fe-894d-c56180f241dd",
@@ -13,7 +13,10 @@
       "originalUrl": "https://f6.market.xiaomi.com/download/ThemeMarket/08d83f3b0aa2749b78a473b14936e7752cc1409d7",
       "originalSha256": "e2aa624203619fdf3bbb8d15a0651b5135ddaf946f09ab11b78a02f0410d9fd1",
       "patch": "patches/pt-BR/19aff8ef-18d7-46fe-894d-c56180f241dd/2/2x2/r1.json",
-      "patchSha256": "ea37dbc2132acf205fc5a0d15e4dc31c9fe5182c97e5a7cfe7e844480c881b3c"
+      "patchSha256": "ea37dbc2132acf205fc5a0d15e4dc31c9fe5182c97e5a7cfe7e844480c881b3c",
+      "archive": "widgets/pt-BR/19aff8ef-18d7-46fe-894d-c56180f241dd/2/2x2/r1.zip",
+      "archiveSha256": "1685913a2aacf9a482b9cc48699764038d79d1f42bfabac29f4e3eec05dba9ce",
+      "archiveBytes": 123731
     }
   ]
 }
